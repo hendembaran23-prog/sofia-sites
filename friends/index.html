@@ -222,4 +222,4 @@ function mail(){const l=lang(),v=['f1','f2'].map(k=>pick[k]&&pick[k].dataset[l])
 for(const id of['f1','f2'])document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const o of b.parentNode.children)o.setAttribute('aria-pressed',o==b);pick[id]=b;mail()});
 document.getElementById('msg').addEventListener('input',mail);
 document.querySelector('.lang').addEventListener('change',e=>{document.documentElement.lang=e.target.id;split();mail();ScrollTrigger.refresh()});
-</script><script src="../_s/s.js?v=1" defer></script><script src="https://js-de.sentry-cdn.com/9b7c8a8957f50cf65131cdc868482851.min.js" crossorigin="anonymous" async></script></body></html>
+</script></body></html>

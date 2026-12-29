@@ -140,4 +140,4 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-send
  if(b.dataset.by=='wa'){open('https://wa.me/'+TEL.slice(1)+'?text='+encodeURIComponent(m),'_blank','noopener');return}let ok=false;try{await navigator.clipboard.writeText(m);ok=true}catch(e){}toast(ok?L('Съобщението е копирано. Поставете го във Viber.','Message copied. Paste it in Viber.'):m);setTimeout(()=>location.href='viber://chat?number='+encodeURIComponent(TEL),ok?500:1800)});
 addEventListener('scroll',()=>$('#nav').classList.toggle('s',scrollY>innerHeight-70),{passive:true});
 paint();texts();days();
-</script><script src="../_s/s.js?v=1" defer></script><script src="https://js-de.sentry-cdn.com/9b7c8a8957f50cf65131cdc868482851.min.js" crossorigin="anonymous" async></script></body></html>
+</script></body></html>
