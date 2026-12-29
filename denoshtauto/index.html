@@ -187,4 +187,4 @@ if(calm||!film||scrollY>innerHeight||dlg.open){intro.remove();film&&film.preload
  .to('.beam',{opacity:.95,duration:.08},1.35).to('.beam',{opacity:.25,duration:.07},1.43).to('.beam',{opacity:1,duration:.1},1.52).to('.beam',{opacity:0,duration:.4},1.75)
  .add(()=>film.lows(),1.2).add(()=>{let go=0;const on=()=>{if(!go){go=1;g.play()}};g.pause();film.first.then(on);setTimeout(on,4500)},1.95).to('.lk',{opacity:0,scale:1.12,duration:.38,ease:'power2.in'},1.98).to('#intro .hd',{xPercent:-101,duration:.8,ease:'power4.inOut'},2.05).to('#intro .hn',{xPercent:101,duration:.8,ease:'power4.inOut'},2.05).from(hero.children,{y:26,opacity:0,duration:.6,stagger:.08,ease:'power3.out'},2.45);
  intro.onclick=()=>g.timeScale(5)}
-</script></body></html>
+</script><script src="../_s/s.js?v=1" defer></script><script src="https://js-de.sentry-cdn.com/9b7c8a8957f50cf65131cdc868482851.min.js" crossorigin="anonymous" async></script></body></html>
