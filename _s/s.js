@@ -2,6 +2,7 @@
    Counts an opening, how far the page was read, for how long, and taps on phone or map links. */
 (function(){
 var K='phc_wFcsrZ9SKaAnEXjjhzPxk38Dc9t9F9BSPwxnRzX8BwT6',U='https://eu.i.posthog.com/i/v0/e/',q=location.search,L=null
+try{q+=(performance.getEntriesByType('navigation')[0].name.split('?')[1]||'').replace(/^/,'&')}catch(e){}
 try{if(/[?&]ben\b/.test(q))localStorage.benim='1';L=localStorage.benim}catch(e){}
 var site=(location.pathname.match(/sofia-sites\/([^\/]+)/)||[])[1]||'other',d=document,bg=!/^en/.test(d.documentElement.lang||'bg')
 function note(){var f=d.querySelectorAll('footer');f=f[f.length-1];if(!f||f.querySelector('[data-sn]'))return
