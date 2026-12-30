@@ -1,5 +1,5 @@
 // a blank page folds into the fox: bottom corners in, top edge down, eyes open, the wheel turns
-(function(){var b=document.getElementById('in'),s=b.firstChild,D=document.documentElement;function end(){if(b.t)return;b.t=1;b.classList.add('gone');D.classList.add('ready');setTimeout(function(){b.remove()},900);dispatchEvent(new Event('opened'))}
+(function(){var b=document.getElementById('in'),D=document.documentElement;if(!b||!b.firstChild){D.classList.add('ready');return}var s=b.firstChild;function end(){if(b.t)return;b.t=1;b.classList.add('gone');D.classList.add('ready');setTimeout(function(){b.remove()},900);dispatchEvent(new Event('opened'))}
 var back=0;try{back=performance.getEntriesByType('navigation')[0].type=='back_forward'}catch(e){}if(location.hash.length>1||back){b.t=1;b.style.display='none';D.classList.add('ready');return}
 // iPhones with "Reduce Motion" on still get the opening: the page folds where it stands, nothing flies and nothing slides
 var calm=matchMedia('(prefers-reduced-motion:reduce)').matches
