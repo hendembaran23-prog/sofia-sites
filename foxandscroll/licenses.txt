@@ -1,0 +1,16 @@
+Fox & Scroll: free parts used on this site, with thanks to their authors
+
+Fonts, SIL Open Font License 1.1 (https://openfontlicense.org):
+Dela Gothic One, (c) 2020 The Dela Gothic Project Authors
+Wix Madefor Text, (c) 2021 The Wix Madefor Project Authors
+Prata, (c) 2011 The Prata Project Authors
+Rubik, (c) 2015 The Rubik Project Authors
+Sofia Sans, Sofia Sans Extra Condensed, (c) 2019 The Sofia Sans Project Authors
+Commissioner, (c) 2019 The Commissioner Project Authors
+Geologica, (c) 2020 The Geologica Project Authors
+Tenor Sans, (c) 2010, 2011 Denis Masharov
+
+Code, MIT License:
+three.js, (c) three.js authors
+Lenis, (c) darkroom.engineering
+fflate, (c) Arjun Barrett
