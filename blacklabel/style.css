@@ -104,3 +104,4 @@ dialog{border:0;padding:0;margin:auto;color:var(--ink);background:var(--por);wid
 .sf{display:grid;gap:14px;max-width:640px}.sf>label:not(.ck){display:flex;justify-content:space-between;gap:16px;align-items:center}
 @media print{.pan header,.tpb,.bt2{display:none}}
 @media(prefers-reduced-motion:reduce){dialog[open]{animation:of .25s}.smk i{animation-duration:9s}}
+@media(max-width:360px){[data-wipe]{white-space:normal;max-width:100%}}
